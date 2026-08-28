@@ -104,6 +104,7 @@ Option     		 | Value
 - [Gospider](https://github.com/jaeles-project/gospider)
 - [ParamSpider](https://github.com/devanshbatham/ParamSpider)
 ### Vulnerabilities
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) **➔ I used all the default templates**
 #### 403 Forbidden Bypass
 - [Bypass-403](https://github.com/iamj0ker/bypass-403)
